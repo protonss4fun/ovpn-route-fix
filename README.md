@@ -7,6 +7,9 @@ tags: [macos, openvpn, vpn, launchd]
 
 # ovpn-route-fix
 
+> [!warning]
+> Repositório arquivado. A versão mantida fica no GitLab interno da pay2b, no grupo `devops`.
+
 Corrige o OpenVPN Connect no macOS quando a VPN para de conectar depois de uma troca de rede e só volta reiniciando o Mac. Um LaunchDaemon apaga a rota velha para o servidor da VPN a cada troca de rede.
 
 **Para quem:** quem usa OpenVPN Connect no macOS e troca de Wi-Fi ou cabo com frequência. Ao terminar de ler, você instala a correção e sabe como conferir e remover.
